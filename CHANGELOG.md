@@ -27,3 +27,5 @@ All notable changes to Northwind Desk. The format follows
 ### Added
 - Ticket API: create, list and read tickets.
 - In-memory ticket store.
+
+<!-- throwaway PR to prove only `checks` runs on a pull request -->
