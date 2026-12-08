@@ -8,9 +8,13 @@
     "node": ">=22"
   },
   "scripts": {
+    "prelint": "node scripts/ensure-deps.mjs",
     "lint": "eslint . && tsc --noEmit",
+    "pretest": "node scripts/ensure-deps.mjs",
     "test": "vitest run",
+    "prehealth": "node scripts/ensure-deps.mjs",
     "health": "node scripts/run-health.mjs",
+    "prebuild": "node scripts/ensure-deps.mjs",
     "build": "tsc -p tsconfig.build.json",
     "start": "node dist/server.js"
   },
