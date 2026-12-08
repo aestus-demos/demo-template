@@ -19,7 +19,7 @@ each fits in 1 to 3 tickets on this codebase.
 
 | # | Ask | Seen in | Size |
 | --- | --- | --- | --- |
-| 1 | **Export tickets as CSV** (`GET /tickets.csv`, same filters as the list). | 2 tickets, 3 notes, 3 competitors | 1 to 2 tickets |
+| 1 | **Export tickets as CSV** (`GET /tickets.csv`, same filters as the list). | 3 tickets, 3 notes, 3 competitors | 1 to 2 tickets |
 | 2 | **Snooze a ticket until a date** (hidden from the open list, back on its own). | 1 ticket, 2 notes, 2 competitors | 2 to 3 tickets |
 | 3 | **Filter tickets by customer** (`GET /tickets?customer=<id>`). | 1 ticket, 2 notes | 1 ticket |
 | 4 | Per-customer business hours and time zones for the SLA. | 1 note | larger, later |
